@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login SITTA</title>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="container">
+        <h1>Login Aplikasi SITTA</h1>
+        <p class="muted">Sistem Informasi Tiras dan Transaksi Bahan Ajar UT</p>
+      </div>
+    </header>
+
+    <main class="container" style="padding-top: 1.6rem; max-width: 620px">
+      <section class="card">
+        <h2>Masuk Akun</h2>
+        <form id="loginForm" novalidate>
+          <label>
+            Email
+            <input id="email" type="email" placeholder="contoh: rina@ut.ac.id" required />
+          </label>
+          <label>
+            Password
+            <input id="password" type="password" placeholder="Masukkan password" required />
+          </label>
+          <button type="submit">Login</button>
+        </form>
+
+        <div class="inline-actions" style="margin-top: 0.8rem">
+          <button type="button" class="ghost" data-open-modal="modalForgot">Lupa Password</button>
+          <button type="button" class="ghost" data-open-modal="modalRegister">Daftar</button>
+        </div>
+        <p id="message" class="message" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <section id="modalForgot" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <h3>Lupa Password</h3>
+        <p>
+          Silakan hubungi administrator UPBJJ terdekat untuk proses reset password akun SITTA.
+        </p>
+        <button type="button" class="secondary" data-close-modal>OK, Mengerti</button>
+      </div>
+    </section>
+
+    <section id="modalRegister" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <h3>Daftar Akun Baru</h3>
+        <p>
+          Pendaftaran akun baru dilakukan melalui bagian akademik UT Daerah dan verifikasi operator.
+        </p>
+        <button type="button" class="secondary" data-close-modal>Tutup</button>
+      </div>
+    </section>
+
+    <script src="js/data.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/login.js"></script>
+  </body>
+</html>

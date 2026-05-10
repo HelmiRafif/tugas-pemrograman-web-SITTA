@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard SITTA</title>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="container" style="display: flex; justify-content: space-between; gap: 1rem; align-items: center">
+        <div>
+          <h1>Dashboard Menu</h1>
+          <p id="greetingText" class="muted"></p>
+          <p id="userInfo" class="muted" style="margin-top: 0.25rem"></p>
+        </div>
+        <button id="logoutBtn" type="button" style="width: auto">Logout</button>
+      </div>
+    </header>
+
+    <main class="container" style="padding-top: 1.2rem">
+      <section class="card" style="margin-bottom: 1rem">
+        <h2>Menu Utama</h2>
+        <div class="nav-grid">
+          <article class="nav-item">
+            <h3>Informasi Bahan Ajar</h3>
+            <p class="muted">Lihat stok dan tambah data stok baru.</p>
+            <a href="stok.html" class="btn-link primary">Buka Halaman</a>
+          </article>
+
+          <article class="nav-item">
+            <h3>Tracking Pengiriman</h3>
+            <p class="muted">Lacak status DO mahasiswa.</p>
+            <a href="tracking.html" class="btn-link secondary">Buka Halaman</a>
+          </article>
+
+          <article class="nav-item">
+            <h3>Laporan</h3>
+            <p><span class="badge">Monitoring Progress DO Bahan Ajar</span></p>
+            <p><span class="badge">Rekap Bahan Ajar</span></p>
+            <p class="muted">Simulasi menu laporan.</p>
+          </article>
+
+          <article class="nav-item">
+            <h3>Histori Transaksi Bahan Ajar</h3>
+            <p class="muted">Daftar histori transaksi dapat dikembangkan berikutnya.</p>
+            <button type="button" class="ghost" id="historyBtn">Tampilkan Info</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Informasi Singkat Aplikasi</h2>
+        <ul>
+          <li>Data saat ini berasal dari file dummy JavaScript (front-end only).</li>
+          <li>Halaman tracking menampilkan status dan timeline pengiriman.</li>
+          <li>Halaman stok mendukung tambah baris stok baru via DOM.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>

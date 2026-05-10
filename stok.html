@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Informasi Stok Bahan Ajar</title>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="container" style="display: flex; justify-content: space-between; gap: 1rem; align-items: center">
+        <div>
+          <h1>Informasi Stok Bahan Ajar</h1>
+          <p id="userInfo" class="muted"></p>
+        </div>
+        <div class="inline-actions">
+          <a href="dashboard.html" class="btn-link ghost">Kembali Dashboard</a>
+          <button id="logoutBtn" type="button">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container" style="padding-top: 1.2rem">
+      <section class="card" style="margin-bottom: 1rem">
+        <h2>Tambah Baris Stok Baru</h2>
+        <form id="addStockForm" class="grid-3" novalidate>
+          <label>
+            Kode Lokasi
+            <input id="kodeLokasi" type="text" placeholder="contoh: 0JKT01" required />
+          </label>
+          <label>
+            Kode Barang
+            <input id="kodeBarang" type="text" placeholder="contoh: EKMA4216" required />
+          </label>
+          <label>
+            Nama Barang
+            <input id="namaBarang" type="text" placeholder="Nama bahan ajar" required />
+          </label>
+          <label>
+            Jenis Barang
+            <input id="jenisBarang" type="text" placeholder="contoh: BMP" required />
+          </label>
+          <label>
+            Edisi
+            <input id="edisi" type="text" placeholder="contoh: 1" required />
+          </label>
+          <label>
+            Stok
+            <input id="stok" type="number" min="0" placeholder="0" required />
+          </label>
+          <label>
+            Cover (opsional)
+            <input id="cover" type="text" placeholder="img/namafile.jpg" />
+          </label>
+          <label>
+            Aksi
+            <button type="submit">Tambah Stok</button>
+          </label>
+        </form>
+        <p id="formMessage" class="message"></p>
+      </section>
+
+      <section class="card">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 0.7rem">
+          <h2 style="margin-bottom: 0">Data Stok</h2>
+          <span id="summary" class="badge"></span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kode Lokasi</th>
+                <th>Kode Barang</th>
+                <th>Nama Barang</th>
+                <th>Jenis</th>
+                <th>Edisi</th>
+                <th>Stok</th>
+              </tr>
+            </thead>
+            <tbody id="stokBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/stok.js"></script>
+  </body>
+</html>
